@@ -1,3 +1,12 @@
+
+  /**
+     * Nama: Nalendro Agung Wicaksono
+     * NIM: 250401020137
+     * Kelas: IF207
+     * Nama Matakuliah: Struktur Data dan Algoritma
+     */
+
+  
 public class SortingData {
 
     public static void main(String[] args) {
